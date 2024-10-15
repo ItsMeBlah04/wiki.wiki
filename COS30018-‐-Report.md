@@ -20,4 +20,5 @@ This is the list of COS30018's reports
 [TaskB6_Report.pdf](https://github.com/user-attachments/files/17349446/TaskB6_Report.pdf)
 
 
+[TaskB7_Report.pdf](https://github.com/user-attachments/files/17373710/TaskB7_Report.pdf)
 
