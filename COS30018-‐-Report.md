@@ -22,3 +22,5 @@ This is the list of COS30018's reports
 
 [TaskB7_Report.pdf](https://github.com/user-attachments/files/17373710/TaskB7_Report.pdf)
 
+
+[IndependentResearch.pdf](https://github.com/user-attachments/files/17576915/IndependentResearch.pdf)
